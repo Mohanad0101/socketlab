@@ -1,0 +1,10 @@
+server:
+mohannad@mohannadVM:~/socket/lab01_tcp_echo_one$ python3 server.py 
+server is listening
+new client accepted ('127.0.0.1', 36630)
+received data hello
+**********
+client:
+mohannad@mohannadVM:~/socket/lab01_tcp_echo_one$ python3 client.py 
+echo hello
+
